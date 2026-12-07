@@ -1,0 +1,12 @@
+{
+    "name": "backend-engineering-lab",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Isolated, testable implementations of backend engineering patterns",
+    "scripts": {
+        "test": "echo \"Run tests inside each pattern folder\""
+    },
+    "engines": {
+        "node": ">=20"
+    }
+}
