@@ -26,13 +26,13 @@ Cada implementação possui:
 
 ## Padrões Implementados
 
-| # | Padrão | Status | Pasta |
-|---|---|---|---|
-| 01 | Circuit Breaker | Em andamento | [`01-circuit-breaker`](./01-circuit-breaker) |
-| 02 | Retry + Exponential Backoff + Jitter | Pendente | `02-retry-backoff` |
-| 03 | Outbox Pattern | Pendente | `03-outbox-pattern` |
-| 04 | Bulkhead Pattern | Pendente | `04-bulkhead` |
-| 05 | Timeout + Cancellation | Pendente | `05-timeout-cancellation` |
+| #   | Padrão                               | Status    | Pasta                                        |
+| --- | ------------------------------------ | --------- | -------------------------------------------- |
+| 01  | Circuit Breaker                      | Concluído | [`01-circuit-breaker`](./01-circuit-breaker) |
+| 02  | Retry + Exponential Backoff + Jitter | Pendente  | `02-retry-backoff`                           |
+| 03  | Outbox Pattern                       | Pendente  | `03-outbox-pattern`                          |
+| 04  | Bulkhead Pattern                     | Pendente  | `04-bulkhead`                                |
+| 05  | Timeout + Cancellation               | Pendente  | `05-timeout-cancellation`                    |
 
 ### Prioridade Média
 
@@ -54,8 +54,8 @@ Uma implementação é considerada concluída quando apresenta:
 ## Mapa de Implementação (Projetos Reais)
 
 | Técnica | Projetos | Observação |
-|---|---|---|
-| Fallback entre provedores | Gateway Failover API | Não representa, por si só, uma implementação de Circuit Breaker |
+| ------- | -------- | ---------- |
+| Circuit Breaker | Gateway Failover API (aplicável) | Proteção contra chamadas recorrentes a gateways indisponíveis, complementando o fallback |
 | Processamento Assíncrono | Doc Flow, Task Manager, Order Processing Patterns | RabbitMQ / Celery |
 | Rate Limiting + Antiabuso | LinkSwift | IP + anonymousClientId |
 | Cache-Aside | gRPC Playground, LinkSwift | Redis + PostgreSQL |
