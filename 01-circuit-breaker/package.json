@@ -1,0 +1,9 @@
+{
+    "name": "01-circuit-breaker",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "test": "vitest run",
+        "test:watch": "vitest"
+    }
+}
